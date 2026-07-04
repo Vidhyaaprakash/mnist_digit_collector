@@ -2,7 +2,7 @@ streamlit
 streamlit-drawable-canvas
 numpy
 pandas
-opencv-python
+opencv-python-headless
 pillow
 scipy
 st-gsheets-connection
